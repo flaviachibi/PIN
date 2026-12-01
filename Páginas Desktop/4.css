@@ -135,9 +135,9 @@ body {
     display: flex;
     gap: 55px;
     align-items: center;
-    justify-content: end;
+    justify-content: center;
     flex: 1;
-    margin: 0 auto;
+    margin:auto;
 }
 
 /* Efeito de hover sublinhado no menu */
